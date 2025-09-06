@@ -3,7 +3,7 @@
 This repository contains the **obfuscated code** submissions from the **4th** and **6th** editions of the **Spaghetti Code Contest**, where our team achieved **1st place**.
 
 ## 2025 Team Members:
-[@TheMn](https://github.com/TheMn), [@heokhe](https://github.com/heokhe), [@lazymehr](https://github.com/lazymehr), and [@Mefi22](https://github.com/mefi22)
+[@TheMn](https://github.com/TheMn), [@heokhe](https://github.com/heokhe), [@mehrsa-malekzadeh](https://github.com/mehrsa-malekzadeh), and [@Mefi22](https://github.com/mefi22)
 
 ## 2023 Team Members:
 [@TheMn](https://github.com/TheMn), [@TheFatemeh](https://github.com/TheFatemeh), and [@theSaeed](https://github.com/theSaeed)
